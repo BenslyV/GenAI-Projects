@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+huggingface-hub
+transformers
+sentence-transformers
+python-dotenv
+pypdf
+chromadb
